@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Button } from "~/components/ui/button";
 
 export default function HomePage() {
   return (
@@ -29,6 +30,9 @@ export default function HomePage() {
               Learn more about Create T3 App, the libraries it uses, and how to
               deploy it.
             </div>
+            <Button variant="outline">Documentation</Button>
+            <Button variant="default">Documentation</Button>
+            <Button variant="destructive">Documentation</Button>
           </Link>
         </div>
       </div>
